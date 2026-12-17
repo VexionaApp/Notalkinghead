@@ -1,0 +1,6 @@
+## Interface: 120107
+## Title: Mute Talking Heads
+## Notes: Prevents Talking Head popups and their voiceovers.
+## Version: 1.1.0
+
+MuteTalkingHeads.lua
